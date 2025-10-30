@@ -1,0 +1,17 @@
+{
+  "name": "telegram-reverse-link-bot",
+  "version": "1.0.0",
+  "description": "Telegram Bot for Link Infection with Reverse Shell",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "uuid": "^9.0.1",
+    "body-parser": "^1.20.2",
+    "socket.io": "^4.7.4"
+  }
+}
